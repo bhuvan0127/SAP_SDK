@@ -1,0 +1,24 @@
+<mvc:View controllerName="project3.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Text id="text" text="s3 xml views" /> 
+    <Button id="mm"
+      text="{i18n>show Hello}"
+      press=".onShowHello1"/>
+    <Input id="ji"
+        value="{/rec/name}"
+        description="Hello {/rec/name}"
+        valueLiveUpdate="true"
+        width="42%"/>
+    <Button id="mod"
+    text="Modules" press="onShowHello">
+    </Button>   
+    <Button id="hi"
+    text="button1" press="on1ButtonPress" >
+    </Button>
+    <Button  id="bro"
+    text="button2" press="on2ButtonPress">
+    </Button>
+    </Page>
+</mvc:View>
